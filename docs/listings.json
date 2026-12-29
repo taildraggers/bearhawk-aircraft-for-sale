@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "page_title": "Other Bearhawk Ads on the Web",
+ "updated": "2026-12-29T02:28:45+00:00",
+ "count": 2,
+ "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
+ "search_heading": "Search More Bearhawk Listings",
+ "search_intro": "View additional Bearhawk listings at these fine sites:",
+ "search_links": [
+  {
+   "name": "Trade-A-Plane",
+   "url": "https://www.trade-a-plane.com/filtered/search?s-type=aircraft&s-keyword-search=bearhawk&s-original-search=bearhawk"
+  },
+  {
+   "name": "Controller",
+   "url": "https://www.controller.com/listings?keywords=bearhawk"
+  },
+  {
+   "name": "ASO",
+   "url": "https://aso.com/search?q=Bearhawk"
+  }
+ ],
+ "listings": [
+  {
+   "title": "Bearhawk Companion",
+   "url": "https://www.barnstormers.com/classified-2083575-Bearhawk-Companion.html",
+   "price": "$395,000",
+   "price_value": 395000,
+   "location": "Linden, TN",
+   "date_posted": "December 15, 2026",
+   "date": "2026-12-15",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Bearhawk 4-Place",
+   "url": "https://www.barnstormers.com/classified-2064266-Bearhawk-4-place.html",
+   "price": "Contact for price",
+   "price_value": 0,
+   "location": "Houston, TX",
+   "date_posted": "December 8, 2026",
+   "date": "2026-12-08",
+   "site": "Barnstormers.com"
+  }
+ ]
+}
